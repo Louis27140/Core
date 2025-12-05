@@ -1,20 +1,16 @@
 {
-  "name": "com.louis.template",
-  "displayName": "Louis - Template",
+  "name": "com.louis.xr.core",
+  "displayName": "Louis - XR Core",
   "version": "0.1.0",
   "description": "Package unity template",
-  "unity": "6.0.2",
+  "unity": "2022.3",
   "author": {
     "name": "Louis"
   },
   "license": "MIT",
   "keywords": [
     "unity",
-    "tools"
-  ],
-  "dependencies": {
-  },
-  "publishConfig": {
-    "registry": "http://192.168.1.47:3000/api/packages/louis/npm/"
-  }
+    "tools",
+    "XR"
+  ]
 }
