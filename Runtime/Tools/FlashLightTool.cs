@@ -1,9 +1,11 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 namespace Louis.Core.Tools
 {
+    [DisallowMultipleComponent]
     public class FlashLightTool : MonoBehaviour, ITriggerTool
     {
 

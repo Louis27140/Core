@@ -12,5 +12,12 @@
     "unity",
     "tools",
     "XR"
+  ],
+  "samples": [
+    {
+      "displayName": "Tool",
+      "description": "Sample prefabs for XR Tools (FlashLight, Camera)",
+      "path": "Samples/Tool"
+    }
   ]
 }

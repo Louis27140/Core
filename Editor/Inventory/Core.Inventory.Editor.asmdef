@@ -1,0 +1,16 @@
+{
+    "name": "Core.Inventory.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ffc92b3b9e31b954c9f56461ef7c951f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
